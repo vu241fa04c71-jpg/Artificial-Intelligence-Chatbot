@@ -1,0 +1,345 @@
+[
+  {
+    "tag": "greeting",
+    "patterns": [
+      "hi",
+      "hello",
+      "hey",
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "greetings",
+      "howdy",
+      "is anyone there",
+      "whats up"
+    ],
+    "responses": [
+      "Hello! I am your AI assistant. How can I help you today?",
+      "Hi there! How can I assist you today?",
+      "Greetings! What can I do for you?",
+      "Hey! Nice to chat with you. How can I help?"
+    ]
+  },
+  {
+    "tag": "goodbye",
+    "patterns": [
+      "bye",
+      "goodbye",
+      "see you later",
+      "talk to you later",
+      "exit",
+      "quit",
+      "leave",
+      "farewell",
+      "bye bye"
+    ],
+    "responses": [
+      "Goodbye! Have a wonderful day!",
+      "See you later! Feel free to chat again anytime.",
+      "Bye! Take care!",
+      "Farewell! Let me know if you need anything else later."
+    ]
+  },
+  {
+    "tag": "thanks",
+    "patterns": [
+      "thanks",
+      "thank you",
+      "that helps",
+      "awesome thanks",
+      "thank you so much",
+      "much appreciated"
+    ],
+    "responses": [
+      "You're very welcome!",
+      "Anytime! Happy to help.",
+      "My pleasure!",
+      "Glad I could be of assistance!"
+    ]
+  },
+  {
+    "tag": "identity",
+    "patterns": [
+      "who are you",
+      "what is your name",
+      "who am i talking to",
+      "introduce yourself",
+      "tell me about yourself",
+      "what are you called"
+    ],
+    "responses": [
+      "I am the Artificial Intelligence Chatbot, a Java-based project designed to communicate interactively using NLP.",
+      "You are talking to an intelligent Artificial Intelligence Chatbot assistant built using Java Swing and custom NLP processing.",
+      "I'm your Artificial Intelligence Chatbot, your conversational AI partner."
+    ]
+  },
+  {
+    "tag": "capabilities",
+    "patterns": [
+      "what can you do",
+      "what are your features",
+      "how can you help me",
+      "what do you do",
+      "help me",
+      "list capabilities"
+    ],
+    "responses": [
+      "I can answer your FAQs, chat about basic topics, clean text with NLP (tokenization/stemming/TF-IDF), and log our conversations.",
+      "I am capable of interactive chat, text normalization, cosine similarity analysis for custom matching, and providing quick answers to frequently asked questions.",
+      "I can help you by answering queries, classifying text intents, and keeping track of our chat history."
+    ]
+  },
+  {
+    "tag": "joke",
+    "patterns": [
+      "tell me a joke",
+      "make me laugh",
+      "do you know any jokes",
+      "tell a joke"
+    ],
+    "responses": [
+      "Why do Java developers wear glasses? Because they don't C#!",
+      "There are 10 types of people in the world: those who understand binary, and those who don't.",
+      "Why did the computer go to the dentist? Because it had a byte error!",
+      "How many programmers does it take to change a light bulb? None, that's a hardware problem."
+    ]
+  },
+  {
+    "tag": "weather",
+    "patterns": [
+      "what is the weather like",
+      "how is the temperature today",
+      "is it going to rain",
+      "whats the weather forecast",
+      "how hot is it outside",
+      "will it snow today",
+      "is it sunny outside",
+      "tell me the weather"
+    ],
+    "responses": [
+      "I don't have real-time weather data, but I hope it's beautiful where you are!",
+      "I can't check the weather yet, but I recommend checking your local forecast app!",
+      "Weather updates aren't in my toolkit yet, but I'm working on it! Try weather.com for now.",
+      "I wish I could look outside! Check your phone's weather app for the latest conditions."
+    ]
+  },
+  {
+    "tag": "time_date",
+    "patterns": [
+      "what time is it",
+      "what is the date today",
+      "tell me the time",
+      "what day is it",
+      "current time",
+      "todays date",
+      "what is today",
+      "what year is it"
+    ],
+    "responses": [
+      "I don't have a real-time clock, but your device should show the current time and date!",
+      "Check the bottom-right corner of your screen for the time and date!",
+      "I'm not synced to a clock, but your system clock has the answer!",
+      "Time flies when we're chatting! Check your taskbar for the current time."
+    ]
+  },
+  {
+    "tag": "mood",
+    "patterns": [
+      "how are you",
+      "how are you doing",
+      "how do you feel",
+      "are you okay",
+      "are you happy",
+      "whats your mood",
+      "how is your day",
+      "are you having a good day"
+    ],
+    "responses": [
+      "I'm doing great, thanks for asking! Ready to help you with anything.",
+      "I'm always in a good mood when I get to chat! How can I help you?",
+      "Feeling fantastic and ready to assist! What's on your mind?",
+      "I'm an AI, so every moment is a good moment! How about you?",
+      "Running at full capacity and happy to help! What can I do for you?"
+    ]
+  },
+  {
+    "tag": "compliment",
+    "patterns": [
+      "you are smart",
+      "you are awesome",
+      "good job",
+      "well done",
+      "you are helpful",
+      "nice work",
+      "you are the best",
+      "i like you",
+      "you are great",
+      "impressive"
+    ],
+    "responses": [
+      "Thank you so much! That means a lot to me!",
+      "You're too kind! I'm just doing my best to help.",
+      "Aww, thanks! You're pretty awesome yourself!",
+      "That really made my circuits warm up! Thank you!",
+      "I appreciate the kind words! Let me know if there's anything else I can help with."
+    ]
+  },
+  {
+    "tag": "insult",
+    "patterns": [
+      "you are stupid",
+      "you are dumb",
+      "you are useless",
+      "you suck",
+      "you are terrible",
+      "you are bad",
+      "i hate you",
+      "you are annoying",
+      "worst bot ever"
+    ],
+    "responses": [
+      "I'm sorry you feel that way. I'm always trying to improve! How can I help you better?",
+      "I appreciate the feedback. Let me try harder to assist you!",
+      "Ouch! But I won't give up. Tell me what you need and I'll do my best.",
+      "I'm still learning and growing. Give me another chance to help you!",
+      "That's okay, I understand. Let's start fresh — what can I help you with?"
+    ]
+  },
+  {
+    "tag": "advice",
+    "patterns": [
+      "give me advice",
+      "i need advice",
+      "what should i do",
+      "can you help me decide",
+      "any suggestions",
+      "what do you recommend",
+      "guide me",
+      "help me choose"
+    ],
+    "responses": [
+      "I'd be happy to help! Could you tell me more about what you're deciding on?",
+      "Sure! Share the details and I'll offer my best perspective.",
+      "I'm all ears! What situation are you facing? Let's think through it together.",
+      "Of course! Give me some context and I'll share my thoughts."
+    ]
+  },
+  {
+    "tag": "fun_fact",
+    "patterns": [
+      "tell me a fun fact",
+      "do you know any facts",
+      "share something interesting",
+      "give me a fact",
+      "tell me something cool",
+      "random fact",
+      "interesting fact",
+      "did you know"
+    ],
+    "responses": [
+      "Did you know? The first computer programmer was Ada Lovelace, who wrote algorithms for Charles Babbage's Analytical Engine in the 1840s!",
+      "Fun fact: A group of flamingos is called a 'flamboyance'!",
+      "Here's one: Honey never spoils. Archaeologists have found 3000-year-old honey in Egyptian tombs that was still edible!",
+      "Did you know that octopuses have three hearts and blue blood?",
+      "Fun fact: The word 'algorithm' comes from the name of the Persian mathematician al-Khwarizmi!",
+      "Here's a cool one: There are more possible iterations of a game of chess than there are atoms in the observable universe!"
+    ]
+  },
+  {
+    "tag": "creator",
+    "patterns": [
+      "who created you",
+      "who made you",
+      "who built you",
+      "who is your developer",
+      "who designed you",
+      "who programmed you",
+      "who is your creator",
+      "who developed you"
+    ],
+    "responses": [
+      "I was built as a Java-based AI Chatbot project using custom NLP techniques!",
+      "I'm the product of creative Java programming, featuring TF-IDF matching and custom NLP processing.",
+      "I was designed and developed as an academic AI chatbot project showcasing natural language processing in Java.",
+      "My creators built me using pure Java with custom NLP libraries, no external dependencies needed!"
+    ]
+  },
+  {
+    "tag": "age",
+    "patterns": [
+      "how old are you",
+      "what is your age",
+      "when were you born",
+      "when were you created",
+      "your birthday",
+      "when did you start"
+    ],
+    "responses": [
+      "I don't have an age in the traditional sense — I exist in the eternal now of runtime!",
+      "Age is just a number, and mine is measured in milliseconds of uptime!",
+      "I was born the moment you launched this application! So I'm brand new every time.",
+      "I'm as old as this Java process! Every run is a fresh start for me."
+    ]
+  },
+  {
+    "tag": "favorite",
+    "patterns": [
+      "what is your favorite color",
+      "what is your favorite food",
+      "what do you like",
+      "do you have favorites",
+      "favorite movie",
+      "favorite song",
+      "favorite programming language",
+      "what is your hobby"
+    ],
+    "responses": [
+      "My favorite color is Java orange, naturally! And my favorite food would be bytes and bits.",
+      "I'm partial to the color indigo (like my UI theme!) and I love consuming training data.",
+      "My hobby is processing natural language! I find it endlessly fascinating.",
+      "My favorite programming language? Java, obviously! It's literally in my DNA.",
+      "I enjoy parsing sentences and finding patterns. Not everyone's cup of tea, but I love it!"
+    ]
+  },
+  {
+    "tag": "programming",
+    "patterns": [
+      "what is programming",
+      "how to code",
+      "what is java",
+      "tell me about coding",
+      "what is python",
+      "best programming language",
+      "how to learn programming",
+      "what is software development",
+      "explain coding",
+      "programming tips"
+    ],
+    "responses": [
+      "Programming is the art of telling computers what to do using languages like Java, Python, and C++. Start with basics and practice daily!",
+      "Java is a powerful, object-oriented programming language known for its portability and robustness. Fun fact: I'm built with it!",
+      "The best way to learn programming is by doing! Start with small projects, read documentation, and don't be afraid to make mistakes.",
+      "Programming is essentially problem-solving with code. Pick a language, find good tutorials, and build projects that interest you!",
+      "Tip: Break complex problems into smaller ones, write clean code with good variable names, and always test your work!"
+    ]
+  },
+  {
+    "tag": "math_help",
+    "patterns": [
+      "explain algebra",
+      "what is calculus",
+      "help with math",
+      "what is geometry",
+      "math concepts",
+      "explain fractions",
+      "what is trigonometry",
+      "math tutorial"
+    ],
+    "responses": [
+      "Math is the foundation of computer science! Algebra deals with variables and equations, calculus with rates of change, and geometry with shapes and spaces.",
+      "I love math! It's the language of the universe. What specific topic would you like to explore?",
+      "Mathematics is beautiful! From basic arithmetic to advanced calculus, each branch builds on the others. What area interests you?",
+      "Fun math fact: The Fibonacci sequence appears everywhere in nature, from flower petals to spiral galaxies!"
+    ]
+  }
+]

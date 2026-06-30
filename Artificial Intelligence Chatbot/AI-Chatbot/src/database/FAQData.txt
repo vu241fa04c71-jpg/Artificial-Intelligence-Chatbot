@@ -1,0 +1,35 @@
+Q: What is Artificial Intelligence?
+A: Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems, including learning, reasoning, and self-correction.
+---
+Q: How do I train this chatbot?
+A: You can train this chatbot by adding new intents, patterns, and responses to the training_data.json file, or by adding Q&A pairs to FAQData.txt.
+---
+Q: What is NLP?
+A: Natural Language Processing (NLP) is a branch of artificial intelligence that helps computers understand, interpret, and manipulate human language.
+---
+Q: Is this chatbot rule-based or machine learning based?
+A: It is a hybrid. It uses rule-based matching for specific patterns, and a machine learning approach (TF-IDF vectorization and Cosine Similarity intent classification) for conversational queries.
+---
+Q: What programming language is this chatbot written in?
+A: This chatbot is written in pure Java (compatible with Java 25) using standard libraries and a Java Swing GUI.
+---
+Q: Where is chat history saved?
+A: The chat history is saved to database/ChatHistory.txt in the project directory, logging all interactions with timestamps.
+---
+Q: What is Machine Learning?
+A: Machine Learning is a subset of AI that enables systems to learn from data and improve from experience without being explicitly programmed. It uses statistical techniques to identify patterns.
+---
+Q: What is Deep Learning?
+A: Deep Learning is a subset of Machine Learning that uses neural networks with many layers (hence 'deep') to analyze complex patterns in data. It powers technologies like image recognition and language translation.
+---
+Q: How does TF-IDF work?
+A: TF-IDF (Term Frequency-Inverse Document Frequency) measures how important a word is to a document in a collection. TF counts word frequency in a document, while IDF reduces the weight of common words across all documents.
+---
+Q: What is Cosine Similarity?
+A: Cosine Similarity measures the cosine of the angle between two vectors. In NLP, it compares document vectors to determine how similar two texts are, with values ranging from 0 (no similarity) to 1 (identical).
+---
+Q: What is the difference between Java and Python for AI?
+A: Java offers strong performance, type safety, and enterprise-grade scalability, while Python provides simpler syntax and rich AI/ML libraries like TensorFlow and PyTorch. Both are excellent choices depending on your project needs.
+---
+Q: What exactly is a chatbot?
+A: A chatbot is a software application designed to simulate human conversation through text or voice. Chatbots use techniques from rule-based matching to advanced NLP and machine learning to understand and respond to user queries.

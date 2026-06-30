@@ -1,0 +1,16 @@
+=== Chatbot History Log ===
+[2026-06-23 11:23:34] USER: What is Artificial Intelligence?
+[2026-06-23 11:23:34] BOT: Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems, including learning, reasoning, and self-correction.
+
+[2026-06-23 11:23:44] USER: Is this chatbot rule-based or machine learning based?
+[2026-06-23 11:23:44] BOT: It is a hybrid. It uses rule-based matching for specific patterns, and a machine learning approach (TF-IDF vectorization and Cosine Similarity intent classification) for conversational queries.
+
+[2026-06-23 11:23:45] USER: What is Machine Learning?
+[2026-06-23 11:23:45] BOT: Machine Learning is a subset of AI that enables systems to learn from data and improve from experience without being explicitly programmed. It uses statistical techniques to identify patterns.
+
+[2026-06-23 11:38:59] USER: what is ai
+[2026-06-23 11:38:59] BOT: Java offers strong performance, type safety, and enterprise-grade scalability, while Python provides simpler syntax and rich AI/ML libraries like TensorFlow and PyTorch. Both are excellent choices depending on your project needs.
+
+[2026-06-23 11:39:39] USER: explain  machine learning
+[2026-06-23 11:39:39] BOT: Machine Learning is a subset of AI that enables systems to learn from data and improve from experience without being explicitly programmed. It uses statistical techniques to identify patterns.
+
